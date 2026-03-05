@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Green Earth</title>
+  <!-- tailwind daisy -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- font-inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+
+
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous" referrerpolicy="no-referrer" />
+<style>
+  *{
+     font-family: "Inter", sans-serif;
+  }
+</style>
+
+</head>
+<body>
+  <main>
+    <h1 class="font-bold text-2xl text-center pt-7 text-black">Choose Your Trees</h1>
+ <div class="grid grid-cols-12 gap-5 mx-auto w-11/12 pt-2 ">
+      
+  <!-- categories -->
+      <div class="col-span-3 space-y-1">
+<h1 class="mb-3 font-semibold">Categories</h1>
+<button class="btn btn-active btn-success hover:bg-amber-200 w-full">All Trees</button>
+<div class="rounded space-y-1.5" id="categories-container">
+
+</div>
+
+      </div>
+
+
+
+
+      <!-- green earth -->
+      <div class= "col-span-6">
+<div id="treesContainer" class="grid grid-cols-1 shadow-2xl border-b-cyan-600 sm:grid-cols-3 gap-6">
+
+</div>
+<div class="h-[60vh] hidden justify-center items-center" id="loading-spinner">
+  <span class="loading loading-dots loading-xl"></span>
+</div>
+
+      </div>
+
+
+
+
+      <!-- cart -->
+      <div class="bg-blue-400 col-span-3">
+<h1>ok</h1>
+      </div>
+
+    </div>
+    
+  </main>
+  
+</body>
+<script src="script.js"></script>
+</html>
